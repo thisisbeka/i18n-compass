@@ -1,0 +1,10 @@
+{
+  "cart": {
+    "checkout": "Pay {{ amount }} for {count} items",
+    "pickup": ["At the desk", "From a locker"],
+    "title": "Your cart"
+  },
+  "format": "%s — %d orders",
+  "features": {"express": true},
+  "parcel/label": "Parcel {id}"
+}

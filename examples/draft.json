@@ -1,0 +1,10 @@
+{
+  "cart": {
+    "checkout": "Стоимость {{total}}",
+    "pickup": ["На стойке"],
+    "title": "Корзина"
+  },
+  "features": {"express": "да"},
+  "format": "%s — %d заказов",
+  "old_banner": "Акция завершена"
+}

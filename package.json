@@ -1,0 +1,14 @@
+{
+  "name": "i18n-compass",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Compare nested JSON locale trees and interpolation contracts without printing translations",
+  "scripts": {
+    "test": "node --test",
+    "demo": "node cli.js examples/en.json examples/ru.json"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "author": "Beka (https://github.com/thisisbeka)"
+}

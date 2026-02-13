@@ -1,0 +1,10 @@
+{
+  "cart": {
+    "checkout": "За {count} позиций к оплате {{amount}}",
+    "pickup": ["На стойке", "Из постамата"],
+    "title": "Корзина"
+  },
+  "format": "Заказов у %1$s — %2$d",
+  "features": {"express": false},
+  "parcel/label": "Посылка {id}"
+}

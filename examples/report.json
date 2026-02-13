@@ -1,0 +1,58 @@
+{
+  "reference": "examples/en.json",
+  "locales": [
+    {
+      "file": "examples/ru.json",
+      "checkedStrings": 6,
+      "counts": {
+        "missing": 0,
+        "extra": 0,
+        "type": 0,
+        "placeholders": 0
+      },
+      "issues": []
+    },
+    {
+      "file": "examples/draft.json",
+      "checkedStrings": 4,
+      "counts": {
+        "missing": 2,
+        "extra": 1,
+        "type": 1,
+        "placeholders": 1
+      },
+      "issues": [
+        {
+          "code": "placeholders",
+          "path": "/cart/checkout",
+          "missing": [
+            "{count}",
+            "{{amount}}"
+          ],
+          "extra": [
+            "{{total}}"
+          ]
+        },
+        {
+          "code": "missing",
+          "path": "/cart/pickup/1"
+        },
+        {
+          "code": "type",
+          "path": "/features/express",
+          "expected": "boolean",
+          "actual": "string"
+        },
+        {
+          "code": "extra",
+          "path": "/old_banner"
+        },
+        {
+          "code": "missing",
+          "path": "/parcel~1label"
+        }
+      ]
+    }
+  ],
+  "totalIssues": 5
+}
